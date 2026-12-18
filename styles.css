@@ -157,6 +157,7 @@ button {
 button:hover {
     cursor: pointer;
     transform: scale(1.09);
+    filter: brightness(1.04);
 }
 
 #get-started-text {
@@ -240,7 +241,7 @@ button:hover {
     border-radius: 7px;
     border: 2px solid black;
     box-shadow: 20px 20px #FFF2C4;
-    width: 500px;
+    width: 40%;
     height: auto;
 }
 
@@ -315,12 +316,14 @@ button:hover {
     font-size: 20px;
 }
 
-.designs-row {
+.designs-section {
     display: flex;
-    gap: 8%;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    margin-bottom: 2%;
+    gap: 5rem;
+    width: 80%;
+    margin: 0 auto; /* align enter designs container in the center */
 }
 
 .design-image {
@@ -342,4 +345,23 @@ footer {
     display: inline-flex;
     justify-content: center;
     gap: 50%;
+}
+
+/* Device compatability */
+
+@media (max-width: 600px) {
+
+    .project-section {
+        flex-wrap: wrap;
+        gap: 3rem;
+    }
+    
+    .square {
+        width: 80%;
+    }
+
+    #my-info {
+        flex-wrap: wrap;
+        gap: 3rem;
+    }
 }
