@@ -364,4 +364,9 @@ footer {
         flex-wrap: wrap;
         gap: 3rem;
     }
+
+    .project-description1 {
+        width: 80%;
+        margin: 0 auto;
+    }
 }
