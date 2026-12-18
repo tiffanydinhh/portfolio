@@ -22,6 +22,3 @@ https://tiffanydinhh.github.io/portfolio/
 **Fonts:** \
 **Version Control:** Github \
 **Project Management:** Figma (design reference)
-
-## Future Plans
-* Compatibility across various devices
