@@ -49,7 +49,7 @@ html {
     scroll-behavior: smooth;
 }
 
-a {
+#navbar a {
     color: black;
     text-decoration: none;
 }
@@ -345,6 +345,11 @@ footer {
     display: inline-flex;
     justify-content: center;
     gap: 50%;
+}
+
+li #bht-link {
+    color: blue;
+    text-decoration: underline;
 }
 
 /* Device compatability */
