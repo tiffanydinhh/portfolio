@@ -54,7 +54,7 @@ html {
     text-decoration: none;
 }
 
-a:hover {
+#navbar a:hover {
      text-decoration: underline;
 }
 
